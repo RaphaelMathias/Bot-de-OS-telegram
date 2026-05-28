@@ -21,7 +21,7 @@ estados = NOME, APARELHO, DEFEITO, VALOR, NUMERO, LAUDO, BUSCAR_NUMERO = range(7
 
 arquivo_json = 'os.json'
 
-load_dotenv(dotenv_path=".env/.env")
+load_dotenv(dotenv_path=".env")
 key_token = os.getenv("KEY_TOKEN")
 
 if not os.path.exists(arquivo_json):
